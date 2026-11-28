@@ -1,33 +1,34 @@
-# George Avramidis Portfolio
+# George Avramidis | Data Analyst
 
-A personal Data Analyst portfolio built with HTML, CSS and vanilla JavaScript. It is designed for GitHub Pages and has no build step, framework or package manager.
+I make data easier to trust and easier to use. This portfolio brings together projects that turn raw information into clear analysis, useful dashboards and practical recommendations.
 
-## Preview
+[Visit the portfolio](https://georgeavramidis.github.io/)
 
-Open index.html in a browser. All site pages, styles, scripts, project images and the CV use relative paths.
+## What I do
 
-## Customize the site
+I work across the full path from raw data to a result that helps answer a real question:
 
-- Edit the introduction, services, education, certifications, skills and contact links in index.html.
-- Update the four project summaries in index.html and their detailed case studies in case-studies/.
-- Replace the project visuals in assets/projects/ when a project changes. Keep the current filenames or update the matching image paths in the HTML.
-- Replace assets/George_Avramidis_CV.pdf with the public CV PDF you want visitors to download.
-- Adjust colors, typography, spacing and responsive layouts in styles.css.
-- Theme preference, the mobile menu, project filters and reveal effects are handled in script.js.
+- **Data analysis and business intelligence:** explore data, identify trends, define KPIs and communicate findings.
+- **ETL and data preparation:** use Python, Pandas and SQL to clean, transform and validate data.
+- **Automation:** make recurring data preparation and reporting tasks more consistent with Python, SQL and spreadsheets.
+- **Dashboard development:** build interactive Power BI dashboards for monitoring KPIs and exploring trends.
 
-The displayed project findings are based on the project documentation available when this site was prepared. Confirm the figures and date ranges before publishing future updates.
+## Featured projects
 
-## Publish with GitHub Pages
+- **European income distribution:** a Python and Pandas pipeline that prepares Eurostat data for PostgreSQL, SQL analysis and an interactive Power BI report.
+- **Greece labour market:** a multi-page dashboard following employment, unemployment and participation over time.
+- **Construction activity in Greece:** regional analysis of new buildings, surface area, building volume and storeys using ELSTAT data.
+- **LoLdle information gain solver:** an interactive Python solver that ranks guesses by how effectively they reduce the remaining possibilities.
 
-This repository is named GeorgeAvramidis.github.io, so it can publish as a user site at https://georgeavramidis.github.io/.
+## Tools
 
-1. Keep index.html at the repository root.
-2. Push the site files to the main branch.
-3. In the repository, open **Settings**, then **Pages**.
-4. For branch publishing, choose **Deploy from a branch**, select main and the / (root) folder, then save.
-5. Open the site URL after the Pages deployment finishes.
+Python · Pandas · SQL · PostgreSQL · Power BI · DAX · Excel · Google Sheets
 
-The site is static. GitHub Pages can host the HTML, CSS, JavaScript, images and PDF directly, with no separate build command or paid service.
+## About
+
+I came to analytics through customer service and technology sales. That experience taught me to listen carefully, get the details right and explain solutions in a way people can use. I now bring that mindset to independent data projects, from preparing reliable datasets to building dashboards that make the next question easier to ask.
+
+The portfolio also includes my education, certifications, CV and contact information.
 
 ## Project sources
 
