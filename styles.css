@@ -386,7 +386,7 @@ p {
 
 .hero-image-link img {
   width: 100%;
-  aspect-ratio: 1.25 / 1;
+  aspect-ratio: 16 / 9;
   object-fit: contain;
   background: var(--bg-soft);
   filter: saturate(0.83);
@@ -398,9 +398,10 @@ p {
 }
 
 .image-index {
-  position: absolute;
-  bottom: 0.85rem;
-  left: 0.85rem;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  margin-top: 0.55rem;
   padding: 0.4rem 0.55rem;
   background: rgba(21, 26, 23, 0.86);
   color: #f0f1e8;
@@ -1571,10 +1572,6 @@ p {
     width: 100%;
     justify-self: stretch;
     margin: 0;
-  }
-
-  .hero-image-link img {
-    aspect-ratio: 1.2 / 1;
   }
 
   .scroll-cue {
